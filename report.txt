@@ -1,0 +1,67 @@
+Wireshark Network Traffic Analysis Report
+
+Student Name
+
+Kirtan Darji
+
+Task
+
+Capture and Analyze Network Traffic Using Wireshark
+
+Objective
+
+The objective of this task was to capture live network traffic using Wireshark and analyze different network protocols.
+
+Tools Used
+
+* Wireshark
+* Windows 10/11
+* Google Chrome
+
+Procedure
+
+1. Installed Wireshark on the system.
+2. Started packet capture on the active Wi-Fi interface.
+3. Opened websites such as Google and YouTube to generate network traffic.
+4. Captured packets for approximately one minute.
+5. Applied protocol filters to analyze traffic.
+6. Identified different protocols in the captured packets.
+7. Saved the packet capture as a .pcapng file.
+
+Protocols Identified
+
+DNS (Domain Name System)
+
+Purpose:
+DNS is used to convert domain names into IP addresses.
+
+Observation:
+DNS query and response packets were observed when accessing websites.
+
+TCP (Transmission Control Protocol)
+
+Purpose:
+TCP provides reliable communication between devices.
+
+Observation:
+TCP handshake packets (SYN, SYN-ACK, ACK) were observed.
+
+TLS/HTTPS
+
+Purpose:
+TLS encrypts communication between a browser and a website.
+
+Observation:
+Encrypted web traffic was observed while browsing websites.
+
+Findings
+
+* Successfully captured live network traffic.
+* Observed DNS queries and responses.
+* Identified TCP communication packets.
+* Observed encrypted HTTPS/TLS traffic.
+* Learned how to use filters in Wireshark for protocol analysis.
+
+Conclusion
+
+Wireshark was successfully used to capture and analyze network packets. Different protocols including DNS, TCP, and TLS were identified. This task improved understanding of network communication, packet analysis, and troubleshooting techniques.
